@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Queue System</title>
+<style>
+body{
+font-family: Arial;
+background:#f3f3f3;
+text-align:center;
+padding:40px;
+}
+
+.logo{
+width:120px;
+margin-bottom:10px;
+}
+
+.card{
+background:white;
+padding:25px;
+width:260px;
+margin:auto;
+border-radius:8px;
+box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.big{
+font-size:40px;
+font-weight:bold;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+margin-top:15px;
+}
+
+button{
+width:300px;
+padding:15px;
+margin-top:20px;
+font-size:18px;
+border-radius:6px;
+border:none;
+cursor:pointer;
+}
+
+.move{
+background:white;
+border:2px solid teal;
+color:teal;
+}
+
+.leave{
+background:#0f7d6c;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<img class="logo" src="logo.png">
+
+<h1>Friday</h1>
+
+<div class="card">
+<h3>AHEAD OF YOU</h3>
+<div class="big" id="ahead">382</div>
+
+<hr>
+
+<div class="row">
+<div>
+<p>YOUR NUMBER</p>
+<h2 id="yournumber">572</h2>
+</div>
+
+<div>
+<p>NOW SERVING</p>
+<h2 id="serving">173</h2>
+</div>
+</div>
+</div>
+
+<button class="move">MOVE BACK</button>
+<br>
+<button class="leave">LEAVE QUEUE</button>
+
+</body>
+</html>
